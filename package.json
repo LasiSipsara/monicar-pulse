@@ -1,0 +1,44 @@
+{
+  "name": "@lasinisipsara/monicar-pulse",
+  "version": "1.0.0",
+  "description": "Dependency-aware Kubernetes readiness probes backed by a central health-monitoring API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "test": "jest",
+    "lint": "eslint 'src/**/*.ts'",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "kubernetes",
+    "readiness",
+    "health",
+    "microservices",
+    "probe",
+    "dependency"
+  ],
+  "author": "lasini sipsara",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/dependency-readiness.git"
+  }
+}
